@@ -1,39 +1,17 @@
 # AI-Powered Data Storyteller
 
-Upload a dataset and get insights and a written data story. (Edit this line to describe what yours does.)
+[One line: what it does. Example: Upload a CSV and get charts, key insights, and a plain-English summary of your data.]
 
-## Setup (Windows PowerShell)
+## Features
+- [Feature 1, e.g. upload CSV/Excel files]
+- [Feature 2, e.g. automatic charts and statistics]
+- [Feature 3, e.g. AI-written summary of the findings]
 
-```powershell
-# from project root
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-```
+## Tech Stack
+- Backend: Python, FastAPI, Uvicorn
+- Frontend: [Streamlit / Gradio / other]
+- AI: [model or API you used]
+- Libraries: [Pandas, Matplotlib, etc.]
 
-### Install backend deps
-
-```powershell
-cd backend
-pip install -r requirements.txt
-```
-
-### Install frontend deps
-
-```powershell
-cd ../frontend
-pip install -r requirements.txt
-```
-
-### Run backend (new terminal)
-
-```powershell
-cd backend
-uvicorn app.main:app --reload --port 8000
-```
-
-### Run frontend (another terminal)
-
-```powershell
-cd frontend
-# add your frontend run command here
-```
+## Screenshot
+![App screenshot](screenshot.png)
